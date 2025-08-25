@@ -1,0 +1,27 @@
+
+{
+    "rpc_url": "https://mainnet.helius-rpc.com/?api-key=c5909d42-95d5-4ab3-9974-32cdec3165c7",
+    "blockLimit": 2,
+    "minAppearances": 3,
+    "excludeWallets": ["Gk9f8wk7C47R5oL5X2EXxbPCe6duQw8BH4nmWLWwwx4k"],
+    "numBuysToCheck": 4,
+    "walletBatchSize": 10,
+    "frontrunConfig": {
+        "swapAmount": 4.2,
+        "minAverageCopyTraderVolume": 1.2,
+        "maxTipCapForBotConfig": 0.21,
+        "maxAcceptableTipToIncludeWallet": 0.21,
+        "minConfirmedCopyTradersRequired": 2,
+        "minPreferredBotCopyTradersRequired": 1,
+        "buyTipIncrement": 0.01,
+        "sellTip": 0.004,
+        "dynamicJito": 0,
+        "buySlippageSelection": "manual",
+        "buySlippageValue": 10,
+        "sellSlippageSelection": "infinite",
+        "sellSlippageValue": 100,
+        "lowTipDefinitionThreshold": 0.06,
+        "minLowTipTraderAverageVolume": 1.2,
+        "minLowTipTraderCountRequired": 2
+    }
+}
